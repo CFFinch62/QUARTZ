@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Quartz - Crystal IDE">
+  <title>Quartz — Crystal IDE</title>
+  <defs>
+    <linearGradient id="qBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1A1E"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="qCenter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#EDEFF3"/>
+      <stop offset="100%" stop-color="#B9BEC8"/>
+    </linearGradient>
+    <linearGradient id="qLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D6DAE1"/>
+    </linearGradient>
+    <linearGradient id="qRight" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9AA0AB"/>
+      <stop offset="100%" stop-color="#6E747F"/>
+    </linearGradient>
+    <radialGradient id="qGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="300" height="300" rx="64" ry="64" fill="url(#qBg)"/>
+  <rect x="1.5" y="1.5" width="297" height="297" rx="62.5" ry="62.5" fill="none" stroke="#3A3A42" stroke-width="3"/>
+
+  <ellipse cx="150" cy="152" rx="118" ry="118" fill="url(#qGlow)"/>
+
+  <g>
+    <!-- left facet -->
+    <path d="M150 40 L126 88 L126 214 L150 260 L98 212 L98 102 Z" fill="url(#qLeft)"/>
+    <!-- right facet -->
+    <path d="M150 40 L174 88 L174 214 L150 260 L202 212 L202 102 Z" fill="url(#qRight)"/>
+    <!-- center column -->
+    <path d="M150 40 L174 88 L174 214 L150 260 L126 214 L126 88 Z" fill="url(#qCenter)"/>
+    <!-- facet edges -->
+    <g fill="none" stroke="#0B0B0D" stroke-opacity="0.35" stroke-width="2" stroke-linejoin="round">
+      <path d="M150 40 L126 88 L126 214 L150 260 L98 212 L98 102 Z"/>
+      <path d="M150 40 L174 88 L174 214 L150 260 L202 212 L202 102 Z"/>
+      <path d="M150 40 L174 88 L174 214 L150 260 L126 214 L126 88 Z"/>
+    </g>
+    <!-- specular glint -->
+    <path d="M136 96 L146 96 L142 176 L134 176 Z" fill="#FFFFFF" opacity="0.85"/>
+    <path d="M186 118 L196 128 L190 196 L182 188 Z" fill="#FFFFFF" opacity="0.16"/>
+  </g>
+</svg>
